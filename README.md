@@ -25,5 +25,7 @@
 - [relation/internship-documents.md](relation/internship-documents.md)：推荐信与实习证明开具流程。
 - [performance/fullstack-engineer-standard.md](performance/fullstack-engineer-standard.md)：全栈工程师绩效标准（有效性判定、判定阶梯、分项标准、期初约定）。
 - [performance/fullstack-engineer.md](performance/fullstack-engineer.md)：全栈工程师绩效标准的制定过程，供制定其他岗位标准时参照。
+- [performance/fetch-chat-records.md](performance/fetch-chat-records.md)：获取飞书聊天记录工作流（定位群、拉消息、租户分桶、活跃度统计）。
+- [performance/record-performance.md](performance/record-performance.md)：记录绩效信息工作流（归属判定、写条目、脱敏、收尾）。
 - [plan/intern.md](plan/intern.md)：实习岗位编制。
 - [plan/parttime.md](plan/parttime.md)：兼职岗位编制、提成与结算。
